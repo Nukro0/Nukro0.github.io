@@ -8,67 +8,106 @@
 </head>
 <body>
 <main>
-<nav><a href="index.html">Boom Smash</a><a href="privacy.html">Privacy</a><a href="privacy.html#tr">Gizlilik</a><a href="support.html">Support</a><a href="delete-data.html">Delete data</a></nav>
+<nav><a href="index.html">Boom Smash</a><a href="privacy.html">Privacy</a><a href="privacy.html#tr">Gizlilik</a><a href="terms.html">Terms</a><a href="support.html">Support</a><a href="delete-data.html">Delete data</a></nav>
 <h1>Privacy Policy</h1>
-<p class="meta">Boom Smash: Fırfır Panayırı · Last updated: 23 November 2026</p>
-<p>This policy explains what information the mobile game <strong>Boom Smash: Fırfır Panayırı</strong> ("the Game"), published by <strong>Nemind</strong>, processes.</p>
+<p class="meta">Boom Smash · Last updated: 1 December 2026</p>
 
-<h2>Information collected</h2>
-<p>The Game has no accounts. For the online leaderboard only, it sends the following to our server:</p>
+<p>This policy explains what information the mobile game <strong>Boom Smash</strong> ("the Game", "we"), published by <strong>Nemind</strong>, collects, why, and what you can do about it. We do not ask for your real name, e-mail, phone number, precise location, contacts, photos or microphone.</p>
+
+<h2>1. Data stored only on your device</h2>
+<p>Your progress (levels, ribbons, tokens, boosters, tickets and settings) is saved in the Game's private storage on your phone. It is not uploaded to us except for the leaderboard summary below. Uninstalling the Game deletes it.</p>
+
+<h2>2. Online leaderboard</h2>
+<p>The Game has no accounts. When you play with an internet connection, it sends the following to our leaderboard server:</p>
+<ul>
+<li>a random player ID and a random secret created on your device (not linked to your device ID, account or identity; we store only a hash of the secret),</li>
+<li>the nickname you choose on the Visitor Card (default "Visitor" / "Ziyaretçi"), visible to other players on the leaderboard — please do not use your real name or anything personal,</li>
+<li>your chosen in-game avatar,</li>
+<li>your game progress: number of levels passed, total ribbons and spare balls.</li>
+</ul>
+<p>Inappropriate nicknames are filtered in the Game and on the server. The leaderboard runs on Supabase (supabase.com) over an encrypted connection (HTTPS). Like any web server, it briefly processes your IP address to answer the request; we do not store it with your leaderboard entry.</p>
+<p><strong>Delete your leaderboard data:</strong> see <a href="delete-data.html">how to delete your data</a> or e-mail us (see Contact).</p>
+
+<h2>3. Anonymous gameplay statistics (GameAnalytics)</h2>
+<p>To find out where levels are too hard, too easy or have bugs, the Game sends anonymous gameplay statistics (sessions, level start/complete/fail, in-game token flows, ad events and error logs) to <strong>GameAnalytics</strong>. Android advertising ID tracking is disabled for GameAnalytics; events do not include your name, contacts or precise location.</p>
+<p>You can switch this off at any time in <em>Settings → Notifications &amp; Privacy → Anonymous statistics</em>. GameAnalytics privacy policy: <a href="https://gameanalytics.com/privacy/">gameanalytics.com/privacy</a>.</p>
+
+<h2>4. Push notifications (OneSignal)</h2>
+<p>If you allow notifications, the Game uses <strong>OneSignal</strong> to deliver game announcements and reminders. OneSignal processes your push notification token, your game language and coarse progress tags (such as gameplay stage and current stop) so messages can be sent in your language. No location or advertising ID is sent to OneSignal.</p>
+<p>You can switch notifications off at any time in <em>Settings → Notifications &amp; Privacy → Notifications</em> or in your device's system settings. OneSignal privacy policy: <a href="https://onesignal.com/privacy_policy">onesignal.com/privacy_policy</a>.</p>
+
+<h2>5. Advertising (Unity LevelPlay &amp; AdMob)</h2>
+<p>The Game is free to play and shows rewarded and interstitial ads served through <strong>Unity LevelPlay</strong> and its partner ad networks (<strong>Google AdMob</strong> and <strong>Unity Ads</strong>). To show and measure ads and prevent fraud, these companies may collect device information such as the advertising ID (Android Advertising ID / Apple IDFA, only if you allow tracking), IP address and approximate location derived from it, device model, OS version, ad interactions and diagnostic data.</p>
+<ul>
+<li><strong>EEA, UK &amp; Switzerland:</strong> On first launch Google's certified User Messaging Platform (UMP) consent form is shown. You can change your choice at any time in <em>Settings → Notifications &amp; Privacy → Ad preferences</em>.</li>
+<li><strong>Other regions:</strong> On first launch we ask whether ads may be <strong>personalised</strong>. No ads load until you answer, and if you decline they stay non-personalised. You can change your answer at any time in <em>Settings → Notifications &amp; Privacy → Personalised ads</em>.</li>
+<li><strong>iOS:</strong> The Game asks for App Tracking Transparency (ATT) permission before accessing IDFA. If you decline, your IDFA is not used.</li>
+<li><strong>Android:</strong> You can reset or delete your advertising ID at any time in your device's system settings.</li>
+</ul>
+<p>Unity's privacy policy: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">unity.com/legal/game-player-and-app-user-privacy-policy</a>. Google's advertising privacy policy: <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>.</p>
+
+<h2>6. Summary table</h2>
 <table>
-<tr><th>Data</th><th>Why</th></tr>
-<tr><td><strong>In-game name</strong>: the nickname you choose on the Visitor Card (default "Ziyaretçi"). It is visible to other players on the leaderboard. Please do not use your real name.</td><td>Leaderboard</td></tr>
-<tr><td><strong>Avatar choice</strong>: which of the built-in characters you picked.</td><td>Leaderboard</td></tr>
-<tr><td><strong>Game progress</strong>: number of levels passed, total ribbons and spare balls.</td><td>Leaderboard ranking</td></tr>
-<tr><td><strong>Random player ID</strong>: created on your device on first launch, together with a random secret. It is not linked to your device ID, phone number or any other account.</td><td>Keeping your leaderboard entry yours</td></tr>
+<tr><th>Data</th><th>Purpose</th><th>Shared with</th><th>Kept</th></tr>
+<tr><td>Random player ID, nickname, avatar, levels passed, total ribbons and spare balls</td><td>Online leaderboard</td><td>Supabase (hosting); nickname and score are public</td><td>Until you delete it</td></tr>
+<tr><td>Gameplay events, session and error logs</td><td>Balancing levels &amp; fixing crashes</td><td>GameAnalytics</td><td>Per GameAnalytics policy</td></tr>
+<tr><td>Push token, game language, coarse stage/stop tags</td><td>Push notifications</td><td>OneSignal</td><td>Until opt-out or uninstall</td></tr>
+<tr><td>Advertising ID and device identifiers, approximate location (IP), ad interaction and diagnostic data</td><td>Showing and measuring ads, fraud prevention</td><td>Unity LevelPlay, Google AdMob and Unity Ads</td><td>Per each partner's policy</td></tr>
 </table>
-<p>The Game does not access location, contacts, photos, microphone, advertising ID or device identifiers. There are no ads, analytics or in-app purchases.</p>
-<p>Your progress, settings and coins are stored on your device and are removed when you uninstall the Game.</p>
 
-<h2>Use of information</h2>
-<p>The information is used only to show the online leaderboard. It is not sold, not used for advertising and not shared with third parties. Leaderboard data is hosted on Supabase (supabase.com) over an encrypted connection (HTTPS).</p>
+<h2>7. Your rights</h2>
+<p>Depending on where you live (for example under the GDPR, the UK GDPR, KVKK in Türkiye or the CCPA/CPRA in California), you may ask for access to, correction of, or deletion of your data, and object to its processing. See <a href="delete-data.html">Delete your data</a> or contact us. We do not sell personal information.</p>
 
-<h2>Retention and deletion</h2>
-<p>Your leaderboard entry is kept until you ask us to delete it. See <a href="delete-data.html">how to delete your data</a>.</p>
+<h2>8. Children</h2>
+<p>The Game is not directed at children under 13 and we do not knowingly collect personal data from them. If you believe a child has submitted data, contact us and we will delete it.</p>
 
-<h2>Children</h2>
-<p>The Game is not directed at children under 13 and does not knowingly collect personal information from them. Names shown on the leaderboard are nicknames typed by players; inappropriate names are filtered.</p>
+<h2>9. Security &amp; Changes</h2>
+<p>All traffic between the Game and our servers is encrypted (HTTPS). We will update this page when the Game's data use changes and update the date at the top.</p>
 
-<h2>Changes</h2>
-<p>If this policy changes, the updated version will be published on this page.</p>
-
-<h2>Contact</h2>
+<h2>10. Contact</h2>
 <p>Data controller: Nemind (developer of Boom Smash). E-mail: <a href="mailto:nemindco@gmail.com">nemindco@gmail.com</a></p>
 
 <hr>
 <h1 id="tr">Gizlilik Politikası</h1>
-<p class="meta">Boom Smash: Fırfır Panayırı · Son güncelleme: 23 Kasım 2026</p>
-<p>Bu politika, <strong>Nemind</strong> tarafından yayımlanan <strong>Boom Smash: Fırfır Panayırı</strong> mobil oyununun ("Oyun") hangi bilgileri işlediğini anlatır.</p>
+<p class="meta">Boom Smash · Son güncelleme: 1 Aralık 2026</p>
 
-<h2>Toplanan bilgiler</h2>
-<p>Oyunda hesap açılmaz. Oyun yalnızca çevrimiçi sıralama için aşağıdakileri sunucumuza gönderir:</p>
+<p>Bu politika, <strong>Nemind</strong> tarafından yayımlanan <strong>Boom Smash</strong> mobil oyununun ("Oyun") hangi bilgileri işlediğini, neden kullandığını ve haklarını anlatır. Gerçek adını, e-postanı, telefon numaranı, kesin konumunu, rehberini, fotoğraflarını ya da mikrofonunu istemeyiz.</p>
+
+<h2>1. Yalnızca cihazında saklanan veriler</h2>
+<p>Oyun ilerlemen (bölümler, kurdeleler, jetonlar, güçlendiriciler, biletler ve ayarların) cihazının özel depolama alanında saklanır. Oyunu silersen bu kayıt da silinir.</p>
+
+<h2>2. Çevrimiçi sıralama</h2>
+<p>Oyunda hesap açılmaz. İnternet bağlantısıyla oynadığında çevrimiçi sıralama için yalnızca aşağıdakiler şifreli bağlantı (HTTPS) üzerinden Supabase (supabase.com) sunucusuna gönderilir:</p>
 <ul>
-<li><strong>Oyun içi ad:</strong> Ziyaretçi Kartı'nda seçtiğin takma ad (varsayılanı "Ziyaretçi"). Sıralamada diğer oyunculara görünür. Gerçek adını yazmamanı öneririz.</li>
-<li><strong>Avatar seçimi:</strong> Oyundaki hazır karakterlerden hangisini seçtiğin.</li>
-<li><strong>Oyun ilerlemesi:</strong> Geçtiğin bölüm sayısı, toplam kurdele ve artırdığın top sayısı.</li>
-<li><strong>Rastgele oyuncu kimliği:</strong> Oyun ilk açılışta cihazında rastgele bir kimlik ve gizli anahtar üretir. Bu kimlik cihazına, telefon numarana ya da başka bir hesaba bağlı değildir.</li>
+<li><strong>Rastgele oyuncu kimliği:</strong> İlk açılışta cihazında üretilen rastgele kimlik ve gizli anahtar (sunucuda yalnızca özeti tutulur; cihaz kimliğine veya bir hesaba bağlı değildir).</li>
+<li><strong>Oyun içi ad:</strong> Ziyaretçi Kartı'nda seçtiğin takma ad (varsayılanı "Ziyaretçi"). Sıralamada diğer oyunculara görünür; gerçek adını yazmamanı öneririz. Uygunsuz adlar oyunda ve sunucuda süzülür.</li>
+<li><strong>Avatar ve ilerleme:</strong> Seçtiğin karakter, geçtiğin bölüm sayısı, toplam kurdele ve artırdığın top sayısı.</li>
 </ul>
-<p>Oyun konum, rehber, fotoğraf, mikrofon, reklam kimliği ya da cihaz kimliği gibi bilgilere erişmez. Oyunda reklam, analiz aracı ve uygulama içi satın alma yoktur.</p>
-<p>İlerlemen, ayarların ve jetonların cihazında saklanır. Oyunu silersen bu kayıt da silinir.</p>
 
-<h2>Bilgilerin kullanımı</h2>
-<p>Gönderilen bilgiler yalnızca çevrimiçi sıralamayı göstermek için kullanılır. Satılmaz, reklam için kullanılmaz ve üçüncü taraflarla paylaşılmaz. Sıralama verisi Supabase (supabase.com) altyapısında barındırılır; bağlantı şifrelidir (HTTPS).</p>
+<h2>3. Anonim oyun istatistikleri (GameAnalytics)</h2>
+<p>Bölüm dengesini iyileştirmek ve hataları düzeltmek için <strong>GameAnalytics</strong> üzerinden anonim oyun istatistikleri (oturumlar, bölüm başlangıç/tamamlama/kayıp, oyun içi jeton akışı, reklam olayları ve hata günlükleri) gönderilir. Android reklam kimliği GameAnalytics için kapalıdır.</p>
+<p>İstediğin zaman <em>Ayarlar → Bildirimler ve Gizlilik → Anonim istatistikler</em> seçeneğinden kapatabilirsin.</p>
 
-<h2>Saklama ve silme</h2>
-<p>Sıralama kaydın, silinmesini isteyene kadar saklanır. Silmek için <a href="delete-data.html#tr">bu sayfadaki adımları</a> izle.</p>
+<h2>4. Bildirimler (OneSignal)</h2>
+<p>Bildirim izni verirsen oyun duyuruları ve hatırlatmalar için <strong>OneSignal</strong> kullanılır. OneSignal yalnızca bildirim token'ını, oyun dilini ve kaba ilerleme etiketlerini (oyun aşaması, durak) işler; konum ya da reklam kimliği gönderilmez.</p>
+<p>İstediğin zaman <em>Ayarlar → Bildirimler ve Gizlilik → Bildirimler</em> bölümünden veya telefon ayarlarından kapatabilirsin.</p>
 
-<h2>Çocuklar</h2>
-<p>Oyun 13 yaş altındaki çocuklara özel olarak yönelik değildir ve bilerek kişisel bilgi toplamaz. Sıralamada görünen ad, oyuncunun kendi yazdığı takma addır; uygunsuz adlar süzülür.</p>
+<h2>5. Reklamlar (Unity LevelPlay ve AdMob)</h2>
+<p>Oyun ücretsiz olarak sunulur ve <strong>Unity LevelPlay</strong> aracılığıyla <strong>Google AdMob</strong> ve <strong>Unity Ads</strong> iş ortağı ağlarından ödüllü ve geçiş reklamları gösterir. Reklam sunumu, ölçüm ve sahtekârlığı önleme amacıyla bu iş ortakları reklam kimliği (Android Advertising ID / iOS IDFA — yalnızca izin verirsen), IP adresinden türetilen yaklaşık konum, cihaz modeli, işletim sistemi sürümü ve reklam etkileşim verilerini işleyebilir.</p>
+<ul>
+<li><strong>AEA / Birleşik Krallık / İsviçre:</strong> İlk açılışta Google'ın onaylı UMP onay formu gösterilir. Tercihini istediğin zaman <em>Ayarlar → Bildirimler ve Gizlilik → Reklam tercihleri</em> bölümünden değiştirebilirsin.</li>
+<li><strong>Diğer bölgeler:</strong> İlk açılışta reklamların kişiselleştirilip kişiselleştirilmeyeceği sorulur; onay vermezsen yalnızca kişiselleştirilmemiş reklamlar yüklenir. Seçimini <em>Ayarlar → Bildirimler ve Gizlilik</em> altından her zaman değiştirebilirsin.</li>
+<li><strong>iOS:</strong> IDFA erişimi öncesinde Apple App Tracking Transparency (ATT) izni sorulur; reddedersen IDFA kullanılmaz.</li>
+</ul>
 
-<h2>Değişiklikler</h2>
-<p>Bu politika değişirse güncel hâli bu sayfada yayımlanır.</p>
+<h2>6. Saklama, silme ve hakların</h2>
+<p>Sıralama kaydının silinmesi için <a href="delete-data.html#tr">bu sayfadaki adımları</a> izleyebilirsin. KVKK, GDPR, UK GDPR ve CCPA/CPRA kapsamındaki erişim, düzeltme, itiraz ve silme taleplerin için bizimle iletişime geçebilirsin. Kişisel verileri satmayız.</p>
 
-<h2>İletişim</h2>
+<h2>7. Çocuklar</h2>
+<p>Oyun 13 yaş altındaki çocuklara yönelik değildir ve bilerek çocuklardan kişisel veri toplamaz. Bir çocuğun veri gönderdiğini düşünüyorsan bize yaz; veriyi derhâl silelim.</p>
+
+<h2>8. Değişiklikler ve İletişim</h2>
+<p>Politika güncellendiğinde yeni sürüm bu sayfada yayımlanır.</p>
 <p>Veri sorumlusu: Nemind (Boom Smash geliştiricisi). E-posta: <a href="mailto:nemindco@gmail.com">nemindco@gmail.com</a></p>
 </main>
 </body>
