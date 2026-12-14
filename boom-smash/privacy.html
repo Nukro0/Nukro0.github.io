@@ -10,12 +10,12 @@
 <main>
 <nav><a href="index.html">Boom Smash</a><a href="privacy.html">Privacy</a><a href="privacy.html#tr">Gizlilik</a><a href="terms.html">Terms</a><a href="support.html">Support</a><a href="delete-data.html">Delete data</a></nav>
 <h1>Privacy Policy</h1>
-<p class="meta">Boom Smash · Last updated: 1 December 2026</p>
+<p class="meta">Boom Smash · Last updated: 14 December 2026</p>
 
 <p>This policy explains what information the mobile game <strong>Boom Smash</strong> ("the Game", "we"), published by <strong>Nemind</strong>, collects, why, and what you can do about it. We do not ask for your real name, e-mail, phone number, precise location, contacts, photos or microphone.</p>
 
 <h2>1. Data stored only on your device</h2>
-<p>Your progress (levels, ribbons, tokens, boosters, tickets and settings) is saved in the Game's private storage on your phone. It is not uploaded to us except for the leaderboard summary below. Uninstalling the Game deletes it.</p>
+<p>Your progress (levels, ribbons, tokens, boosters, tickets and settings) is saved in the Game's private storage on your phone. It is not uploaded to us except for the leaderboard summary, the gameplay statistics and the counters described below. Uninstalling the Game deletes it.</p>
 
 <h2>2. Online leaderboard</h2>
 <p>The Game has no accounts. When you play with an internet connection, it sends the following to our leaderboard server:</p>
@@ -30,7 +30,8 @@
 
 <h2>3. Anonymous gameplay statistics (GameAnalytics)</h2>
 <p>To find out where levels are too hard, too easy or have bugs, the Game sends anonymous gameplay statistics (sessions, level start/complete/fail, in-game token flows, ad events and error logs) to <strong>GameAnalytics</strong>. Android advertising ID tracking is disabled for GameAnalytics; events do not include your name, contacts or precise location.</p>
-<p>You can switch this off at any time in <em>Settings → Notifications &amp; Privacy → Anonymous statistics</em>. GameAnalytics privacy policy: <a href="https://gameanalytics.com/privacy/">gameanalytics.com/privacy</a>.</p>
+<p>We also keep aggregate counters on Supabase of how level attempts end (cleared, failed or quit), how many balls were thrown, whether a booster or extra balls were used, and the Game version. They contain no name or player ID.</p>
+<p>You can switch both off at any time in <em>Settings → Notifications &amp; Privacy → Anonymous statistics</em>. GameAnalytics privacy policy: <a href="https://gameanalytics.com/privacy/">gameanalytics.com/privacy</a>.</p>
 
 <h2>4. Push notifications (OneSignal)</h2>
 <p>If you allow notifications, the Game uses <strong>OneSignal</strong> to deliver game announcements and reminders. OneSignal processes your push notification token, your game language and coarse progress tags (such as gameplay stage and current stop) so messages can be sent in your language. No location or advertising ID is sent to OneSignal.</p>
@@ -50,6 +51,7 @@
 <table>
 <tr><th>Data</th><th>Purpose</th><th>Shared with</th><th>Kept</th></tr>
 <tr><td>Random player ID, nickname, avatar, levels passed, total ribbons and spare balls</td><td>Online leaderboard</td><td>Supabase (hosting); nickname and score are public</td><td>Until you delete it</td></tr>
+<tr><td>Aggregate counters per level: result, balls thrown, booster use, Game version (no player ID)</td><td>Balancing levels</td><td>Supabase (hosting)</td><td>Indefinitely, as totals not linked to a player</td></tr>
 <tr><td>Gameplay events, session and error logs</td><td>Balancing levels &amp; fixing crashes</td><td>GameAnalytics</td><td>Per GameAnalytics policy</td></tr>
 <tr><td>Push token, game language, coarse stage/stop tags</td><td>Push notifications</td><td>OneSignal</td><td>Until opt-out or uninstall</td></tr>
 <tr><td>Advertising ID and device identifiers, approximate location (IP), ad interaction and diagnostic data</td><td>Showing and measuring ads, fraud prevention</td><td>Unity LevelPlay, Google AdMob and Unity Ads</td><td>Per each partner's policy</td></tr>
@@ -69,7 +71,7 @@
 
 <hr>
 <h1 id="tr">Gizlilik Politikası</h1>
-<p class="meta">Boom Smash · Son güncelleme: 1 Aralık 2026</p>
+<p class="meta">Boom Smash · Son güncelleme: 14 Aralık 2026</p>
 
 <p>Bu politika, <strong>Nemind</strong> tarafından yayımlanan <strong>Boom Smash</strong> mobil oyununun ("Oyun") hangi bilgileri işlediğini, neden kullandığını ve haklarını anlatır. Gerçek adını, e-postanı, telefon numaranı, kesin konumunu, rehberini, fotoğraflarını ya da mikrofonunu istemeyiz.</p>
 
@@ -86,7 +88,8 @@
 
 <h2>3. Anonim oyun istatistikleri (GameAnalytics)</h2>
 <p>Bölüm dengesini iyileştirmek ve hataları düzeltmek için <strong>GameAnalytics</strong> üzerinden anonim oyun istatistikleri (oturumlar, bölüm başlangıç/tamamlama/kayıp, oyun içi jeton akışı, reklam olayları ve hata günlükleri) gönderilir. Android reklam kimliği GameAnalytics için kapalıdır.</p>
-<p>İstediğin zaman <em>Ayarlar → Bildirimler ve Gizlilik → Anonim istatistikler</em> seçeneğinden kapatabilirsin.</p>
+<p>Ayrıca bölüm denemelerinin sonucu (geçildi, kaybedildi, çıkıldı), atılan top sayısı, güç ya da ek top kullanılıp kullanılmadığı ve oyun sürümü, kimlik veya ad içermeyen toplu sayaçlar olarak Supabase üzerinde tutulur.</p>
+<p>İkisini de istediğin zaman <em>Ayarlar → Bildirimler ve Gizlilik → Anonim istatistikler</em> seçeneğinden kapatabilirsin.</p>
 
 <h2>4. Bildirimler (OneSignal)</h2>
 <p>Bildirim izni verirsen oyun duyuruları ve hatırlatmalar için <strong>OneSignal</strong> kullanılır. OneSignal yalnızca bildirim token'ını, oyun dilini ve kaba ilerleme etiketlerini (oyun aşaması, durak) işler; konum ya da reklam kimliği gönderilmez.</p>
