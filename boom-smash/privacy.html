@@ -14,8 +14,8 @@
 
 <p>This policy explains what information the mobile game <strong>Boom Smash</strong> ("the Game", "we"), published by <strong>Nemind</strong>, collects, why, and what you can do about it. We do not ask for your real name, e-mail, phone number, precise location, contacts, photos or microphone.</p>
 
-<h2>1. Data stored only on your device</h2>
-<p>Your progress (levels, ribbons, tokens, boosters, tickets and settings) is saved in the Game's private storage on your phone. It is not uploaded to us except for the leaderboard summary, the gameplay statistics and the counters described below. Uninstalling the Game deletes it.</p>
+<h2>1. Data stored on your device</h2>
+<p>Your progress (levels, ribbons, tokens, boosters, tickets and settings) is saved in the Game's private storage on your phone. The full save is not uploaded to our servers; only the leaderboard summary, gameplay statistics, level counters and notification tags described below are sent. Uninstalling the Game deletes the copy on your phone. If Google backup is on, Android may keep a copy in your Google account and restore it when you reinstall.</p>
 
 <h2>2. Online leaderboard</h2>
 <p>The Game has no accounts. When you play with an internet connection, it sends the following to our leaderboard server:</p>
@@ -26,22 +26,23 @@
 <li>your game progress: number of levels passed, total ribbons and spare balls.</li>
 </ul>
 <p>Inappropriate nicknames are filtered in the Game and on the server. The leaderboard runs on Supabase (supabase.com) over an encrypted connection (HTTPS). Like any web server, it briefly processes your IP address to answer the request; we do not store it with your leaderboard entry.</p>
+<p>To check the time and your internet connection, the Game also contacts this Supabase server and a Google address. These requests carry no player ID, but like any web request they reveal your IP address.</p>
 <p><strong>Delete your leaderboard data:</strong> see <a href="delete-data.html">how to delete your data</a> or e-mail us (see Contact).</p>
 
 <h2>3. Anonymous gameplay statistics (GameAnalytics)</h2>
-<p>To find out where levels are too hard, too easy or have bugs, the Game sends anonymous gameplay statistics (sessions, level start/complete/fail, in-game token flows, ad events and error logs) to <strong>GameAnalytics</strong>. Android advertising ID tracking is disabled for GameAnalytics; events do not include your name, contacts or precise location.</p>
+<p>To find out where levels are too hard, too easy or have bugs, the Game sends anonymous gameplay statistics (sessions, level start/complete/fail, in-game token flows, ad events and error logs) to <strong>GameAnalytics</strong>. Android advertising ID tracking is disabled for GameAnalytics; events do not include your name, contacts or precise location. Events carry a random ID created by GameAnalytics, on Android also Google's App Set ID, on iOS also Apple's vendor identifier (IDFV), and basic device information (such as model, OS version and connection type).</p>
 <p>We also keep aggregate counters on Supabase of how level attempts end (cleared, failed or quit), how many balls were thrown, whether a booster or extra balls were used, and the Game version. They contain no name or player ID.</p>
-<p>You can switch both off at any time in <em>Settings → Notifications &amp; Privacy → Anonymous statistics</em>. GameAnalytics privacy policy: <a href="https://gameanalytics.com/privacy/">gameanalytics.com/privacy</a>.</p>
+<p>You can switch both off at any time in <em>Settings → Notifications &amp; Privacy → Anonymous statistics</em>. With the switch off no statistics are sent; GameAnalytics only receives a technical start-up request without an ID. GameAnalytics privacy policy: <a href="https://gameanalytics.com/privacy/">gameanalytics.com/privacy</a>.</p>
 
 <h2>4. Push notifications (OneSignal)</h2>
-<p>If you allow notifications, the Game uses <strong>OneSignal</strong> to deliver game announcements and reminders. OneSignal processes your push notification token, your game language and coarse progress tags (such as gameplay stage and current stop) so messages can be sent in your language. No location or advertising ID is sent to OneSignal.</p>
+<p>The Game uses <strong>OneSignal</strong> to deliver game announcements and reminders. On iOS and on Android 13 or later, notifications are shown only if you allow them; on older Android versions they are on by default until you switch them off. Whether or not notifications are on, OneSignal processes a random ID, your push notification token, your game language, coarse progress tags (such as gameplay stage and current stop) and basic device and session information (such as device model, OS and Game version, time zone, mobile carrier and connection type). No precise location or advertising ID is sent to OneSignal.</p>
 <p>You can switch notifications off at any time in <em>Settings → Notifications &amp; Privacy → Notifications</em> or in your device's system settings. OneSignal privacy policy: <a href="https://onesignal.com/privacy_policy">onesignal.com/privacy_policy</a>.</p>
 
 <h2>5. Advertising (Unity LevelPlay &amp; AdMob)</h2>
-<p>The Game is free to play and shows rewarded and interstitial ads served through <strong>Unity LevelPlay</strong> and its partner ad networks (<strong>Google AdMob</strong> and <strong>Unity Ads</strong>). To show and measure ads and prevent fraud, these companies may collect device information such as the advertising ID (Android Advertising ID / Apple IDFA, only if you allow tracking), IP address and approximate location derived from it, device model, OS version, ad interactions and diagnostic data.</p>
+<p>The Game is free to play and shows rewarded and interstitial ads served through <strong>Unity LevelPlay</strong> and its partner ad networks (<strong>Google AdMob</strong> and <strong>Unity Ads</strong>). To show and measure ads and prevent fraud, these companies may collect device information such as the advertising ID (Android Advertising ID; on iOS the Apple IDFA, only if you allow tracking), IP address and approximate location derived from it, device model, OS version, ad interactions and diagnostic data.</p>
 <ul>
 <li><strong>EEA, UK &amp; Switzerland:</strong> On first launch Google's certified User Messaging Platform (UMP) consent form is shown. You can change your choice at any time in <em>Settings → Notifications &amp; Privacy → Ad preferences</em>.</li>
-<li><strong>Other regions:</strong> On first launch we ask whether ads may be <strong>personalised</strong>. No ads load until you answer, and if you decline they stay non-personalised. You can change your answer at any time in <em>Settings → Notifications &amp; Privacy → Personalised ads</em>.</li>
+<li><strong>Other regions:</strong> On first launch we ask whether ads may be <strong>personalised</strong>. Until you answer, and if you decline, only non-personalised ads are requested. You can change your answer at any time in <em>Settings → Notifications &amp; Privacy → Personalised ads</em>.</li>
 <li><strong>iOS:</strong> The Game asks for App Tracking Transparency (ATT) permission before accessing IDFA. If you decline, your IDFA is not used.</li>
 <li><strong>Android:</strong> You can reset or delete your advertising ID at any time in your device's system settings.</li>
 </ul>
@@ -52,8 +53,8 @@
 <tr><th>Data</th><th>Purpose</th><th>Shared with</th><th>Kept</th></tr>
 <tr><td>Random player ID, nickname, avatar, levels passed, total ribbons and spare balls</td><td>Online leaderboard</td><td>Supabase (hosting); nickname and score are public</td><td>Until you delete it</td></tr>
 <tr><td>Aggregate counters per level: result, balls thrown, booster use, Game version (no player ID)</td><td>Balancing levels</td><td>Supabase (hosting)</td><td>Indefinitely, as totals not linked to a player</td></tr>
-<tr><td>Gameplay events, session and error logs</td><td>Balancing levels &amp; fixing crashes</td><td>GameAnalytics</td><td>Per GameAnalytics policy</td></tr>
-<tr><td>Push token, game language, coarse stage/stop tags</td><td>Push notifications</td><td>OneSignal</td><td>Until opt-out or uninstall</td></tr>
+<tr><td>Gameplay events, session and error logs, random ID, App Set ID (Android), vendor identifier IDFV (iOS), basic device information</td><td>Balancing levels &amp; fixing crashes</td><td>GameAnalytics</td><td>Per GameAnalytics policy</td></tr>
+<tr><td>Random ID, push token, game language, coarse stage/stop tags, basic device and session information</td><td>Push notifications</td><td>OneSignal</td><td>Per OneSignal policy</td></tr>
 <tr><td>Advertising ID and device identifiers, approximate location (IP), ad interaction and diagnostic data</td><td>Showing and measuring ads, fraud prevention</td><td>Unity LevelPlay, Google AdMob and Unity Ads</td><td>Per each partner's policy</td></tr>
 </table>
 
@@ -75,32 +76,34 @@
 
 <p>Bu politika, <strong>Nemind</strong> tarafından yayımlanan <strong>Boom Smash</strong> mobil oyununun ("Oyun") hangi bilgileri işlediğini, neden kullandığını ve haklarını anlatır. Gerçek adını, e-postanı, telefon numaranı, kesin konumunu, rehberini, fotoğraflarını ya da mikrofonunu istemeyiz.</p>
 
-<h2>1. Yalnızca cihazında saklanan veriler</h2>
-<p>Oyun ilerlemen (bölümler, kurdeleler, jetonlar, güçlendiriciler, biletler ve ayarların) cihazının özel depolama alanında saklanır. Oyunu silersen bu kayıt da silinir.</p>
+<h2>1. Cihazında saklanan veriler</h2>
+<p>Oyun ilerlemen (bölümler, kurdeleler, jetonlar, güçlendiriciler, biletler ve ayarların) cihazının özel depolama alanında saklanır. Kaydın tamamı sunucularımıza gönderilmez; yalnızca aşağıda anlatılan sıralama özeti, oyun istatistikleri, bölüm sayaçları ve bildirim etiketleri gönderilir. Oyunu silersen telefonundaki kayıt silinir. Google yedeklemesi açıksa Android kaydın bir kopyasını Google hesabında tutabilir ve oyunu yeniden kurduğunda geri yükleyebilir.</p>
 
 <h2>2. Çevrimiçi sıralama</h2>
 <p>Oyunda hesap açılmaz. İnternet bağlantısıyla oynadığında çevrimiçi sıralama için yalnızca aşağıdakiler şifreli bağlantı (HTTPS) üzerinden Supabase (supabase.com) sunucusuna gönderilir:</p>
 <ul>
-<li><strong>Rastgele oyuncu kimliği:</strong> İlk açılışta cihazında üretilen rastgele kimlik ve gizli anahtar (sunucuda yalnızca özeti tutulur; cihaz kimliğine veya bir hesaba bağlı değildir).</li>
+<li><strong>Rastgele oyuncu kimliği:</strong> Cihazında üretilen rastgele kimlik ve gizli anahtar (sunucuda yalnızca özeti tutulur; cihaz kimliğine veya bir hesaba bağlı değildir).</li>
 <li><strong>Oyun içi ad:</strong> Ziyaretçi Kartı'nda seçtiğin takma ad (varsayılanı "Ziyaretçi"). Sıralamada diğer oyunculara görünür; gerçek adını yazmamanı öneririz. Uygunsuz adlar oyunda ve sunucuda süzülür.</li>
 <li><strong>Avatar ve ilerleme:</strong> Seçtiğin karakter, geçtiğin bölüm sayısı, toplam kurdele ve artırdığın top sayısı.</li>
 </ul>
+<p>Oyun, saati ve internet bağlantını denetlemek için bu Supabase sunucusuna ve bir Google adresine de istek gönderir. Bu isteklerde oyuncu kimliği yoktur, ancak her web isteği gibi IP adresin görünür.</p>
 
 <h2>3. Anonim oyun istatistikleri (GameAnalytics)</h2>
-<p>Bölüm dengesini iyileştirmek ve hataları düzeltmek için <strong>GameAnalytics</strong> üzerinden anonim oyun istatistikleri (oturumlar, bölüm başlangıç/tamamlama/kayıp, oyun içi jeton akışı, reklam olayları ve hata günlükleri) gönderilir. Android reklam kimliği GameAnalytics için kapalıdır.</p>
+<p>Bölüm dengesini iyileştirmek ve hataları düzeltmek için <strong>GameAnalytics</strong> üzerinden anonim oyun istatistikleri (oturumlar, bölüm başlangıç/tamamlama/kayıp, oyun içi jeton akışı, reklam olayları ve hata günlükleri) gönderilir. Android reklam kimliği GameAnalytics için kapalıdır. Olaylarla birlikte GameAnalytics'in ürettiği rastgele bir kimlik, Android'de ayrıca Google App Set ID, iOS'ta ayrıca Apple'ın satıcı kimliği (IDFV) ve temel cihaz bilgileri (model, işletim sistemi sürümü, bağlantı türü gibi) gönderilir.</p>
 <p>Ayrıca bölüm denemelerinin sonucu (geçildi, kaybedildi, çıkıldı), atılan top sayısı, güç ya da ek top kullanılıp kullanılmadığı ve oyun sürümü, kimlik veya ad içermeyen toplu sayaçlar olarak Supabase üzerinde tutulur.</p>
-<p>İkisini de istediğin zaman <em>Ayarlar → Bildirimler ve Gizlilik → Anonim istatistikler</em> seçeneğinden kapatabilirsin.</p>
+<p>İkisini de istediğin zaman <em>Ayarlar → Bildirimler ve Gizlilik → Anonim istatistikler</em> seçeneğinden kapatabilirsin. Kapalıyken istatistik gönderilmez; GameAnalytics'e yalnızca kimlik içermeyen teknik bir başlangıç isteği gider.</p>
 
 <h2>4. Bildirimler (OneSignal)</h2>
-<p>Bildirim izni verirsen oyun duyuruları ve hatırlatmalar için <strong>OneSignal</strong> kullanılır. OneSignal yalnızca bildirim token'ını, oyun dilini ve kaba ilerleme etiketlerini (oyun aşaması, durak) işler; konum ya da reklam kimliği gönderilmez.</p>
+<p>Oyun duyuruları ve hatırlatmalar için <strong>OneSignal</strong> kullanılır. iOS'ta ve Android 13 ile sonrasında bildirimler yalnızca izin verirsen gösterilir; daha eski Android sürümlerinde sen kapatana kadar açıktır. Bildirimler açık olsa da olmasa da OneSignal rastgele bir kimliği, bildirim token'ını, oyun dilini, kaba ilerleme etiketlerini (oyun aşaması ve durak gibi) ve temel cihaz ve oturum bilgilerini (cihaz modeli, işletim sistemi ve oyun sürümü, saat dilimi, mobil operatör ve bağlantı türü gibi) işler. OneSignal'a kesin konum ya da reklam kimliği gönderilmez.</p>
 <p>İstediğin zaman <em>Ayarlar → Bildirimler ve Gizlilik → Bildirimler</em> bölümünden veya telefon ayarlarından kapatabilirsin.</p>
 
 <h2>5. Reklamlar (Unity LevelPlay ve AdMob)</h2>
-<p>Oyun ücretsiz olarak sunulur ve <strong>Unity LevelPlay</strong> aracılığıyla <strong>Google AdMob</strong> ve <strong>Unity Ads</strong> iş ortağı ağlarından ödüllü ve geçiş reklamları gösterir. Reklam sunumu, ölçüm ve sahtekârlığı önleme amacıyla bu iş ortakları reklam kimliği (Android Advertising ID / iOS IDFA — yalnızca izin verirsen), IP adresinden türetilen yaklaşık konum, cihaz modeli, işletim sistemi sürümü ve reklam etkileşim verilerini işleyebilir.</p>
+<p>Oyun ücretsiz olarak sunulur ve <strong>Unity LevelPlay</strong> aracılığıyla <strong>Google AdMob</strong> ve <strong>Unity Ads</strong> iş ortağı ağlarından ödüllü ve geçiş reklamları gösterir. Reklam sunumu, ölçüm ve sahtekârlığı önleme amacıyla bu iş ortakları reklam kimliği (Android Advertising ID; iOS'ta IDFA yalnızca izin verirsen), IP adresi ve ondan türetilen yaklaşık konum, cihaz modeli, işletim sistemi sürümü, reklam etkileşimleri ve teşhis verilerini işleyebilir.</p>
 <ul>
 <li><strong>AEA / Birleşik Krallık / İsviçre:</strong> İlk açılışta Google'ın onaylı UMP onay formu gösterilir. Tercihini istediğin zaman <em>Ayarlar → Bildirimler ve Gizlilik → Reklam tercihleri</em> bölümünden değiştirebilirsin.</li>
-<li><strong>Diğer bölgeler:</strong> İlk açılışta reklamların kişiselleştirilip kişiselleştirilmeyeceği sorulur; onay vermezsen yalnızca kişiselleştirilmemiş reklamlar yüklenir. Seçimini <em>Ayarlar → Bildirimler ve Gizlilik</em> altından her zaman değiştirebilirsin.</li>
+<li><strong>Diğer bölgeler:</strong> İlk açılışta reklamların kişiselleştirilip kişiselleştirilmeyeceği sorulur; yanıt verene kadar ve onay vermezsen yalnızca kişiselleştirilmemiş reklamlar istenir. Seçimini <em>Ayarlar → Bildirimler ve Gizlilik → Kişiselleştirilmiş reklam</em> bölümünden her zaman değiştirebilirsin.</li>
 <li><strong>iOS:</strong> IDFA erişimi öncesinde Apple App Tracking Transparency (ATT) izni sorulur; reddedersen IDFA kullanılmaz.</li>
+<li><strong>Android:</strong> Reklam kimliğini telefon ayarlarından istediğin zaman sıfırlayabilir ya da silebilirsin.</li>
 </ul>
 
 <h2>6. Saklama, silme ve hakların</h2>
